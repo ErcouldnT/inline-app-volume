@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.svg" width="96" alt="Inline App Volume icon"></p>
+
 # Inline App Volume
 
 A GNOME Shell extension that adds a volume slider for every application playing
@@ -11,6 +13,12 @@ microphone and brightness sliders. No separate "Mixer" submenu to open.
 Works with GNOME Shell 51 on PipeWire (pipewire-pulse) or PulseAudio.
 
 ## Installation
+
+### From extensions.gnome.org
+
+Install it from [extensions.gnome.org](https://extensions.gnome.org/extension/12342/inline-app-volume/) (pending review), or with the *Extension Manager* app.
+
+### From source
 
 ```sh
 git clone https://github.com/ErcouldnT/inline-app-volume.git ~/inline-app-volume
