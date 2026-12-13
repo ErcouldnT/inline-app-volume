@@ -38,7 +38,7 @@ class AppSlider extends QuickSlider {
         this._appIconName = stream.get_icon_name?.() || 'application-x-executable-symbolic';
         const name = app?.get_name() ?? stream.get_name?.() ?? stream.get_description?.() ?? '';
 
-        // Uygulama adı etiketi (ikon ile çubuk arasına)
+        // App name label, between the icon and the slider
         const box = this.get_child();
         this._label = new St.Label({
             text: name,
@@ -85,7 +85,7 @@ class AppSlider extends QuickSlider {
         } else {
             this.iconName = this._appIconName;
         }
-        this.iconLabel = muted ? 'Sesi aç' : 'Sessize al';
+        this.iconLabel = muted ? 'Unmute' : 'Mute';
     }
 
     destroy() {
@@ -115,7 +115,7 @@ export default class InlineAppVolume extends Extension {
         this._qs = null;
     }
 
-    // Yerleşik sürgülerin bittiği yer: ilk QuickSlider olmayan öğe
+    // End of the built-in sliders: the first item that is not a QuickSlider
     _sibling() {
         let child = this._qs.menu.getFirstItem();
         while (child instanceof QuickSlider)

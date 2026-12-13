@@ -1,6 +1,10 @@
 {
   "uuid": "inline-app-volume@erkut.local",
   "name": "Inline App Volume",
-  "description": "Hızlı Ayarlar'daki ses/mikrofon/parlaklık çubuklarının altına her uygulama için ses çubuğu ekler.",
-  "shell-version": ["50", "51"]
+  "description": "Adds a volume slider for each application right below the volume, microphone and brightness sliders in Quick Settings.",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "url": "https://github.com/ErcouldnT/inline-app-volume"
 }

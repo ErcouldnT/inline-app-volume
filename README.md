@@ -1,24 +1,37 @@
 # Inline App Volume
 
-GNOME Shell eklentisi: Hızlı Ayarlar menüsünde ses / mikrofon / parlaklık
-çubuklarının hemen altına, ses çalan her uygulama için ayrı bir ses çubuğu ekler.
-Ayrı bir "Mixer" menüsü açmaya gerek kalmaz.
+A GNOME Shell extension that adds a volume slider for every application playing
+audio directly into the Quick Settings menu, right below the built-in volume,
+microphone and brightness sliders. No separate "Mixer" submenu to open.
 
-- Uygulama simgesi ve adı çubuğun solunda görünür
-- Simgeye tıklamak uygulamayı sessize alır / sesini açar
-- Uygulama ses çalmaya başlayınca çubuk belirir, kapanınca kaybolur
+- The app's icon and name are shown to the left of its slider
+- Click the icon to mute / unmute the app
+- Sliders appear when an app starts playing audio and disappear when it stops
 
-GNOME Shell 50–51, PipeWire (pipewire-pulse) veya PulseAudio ile çalışır.
+Works with GNOME Shell 50–51 on PipeWire (pipewire-pulse) or PulseAudio.
 
-## Kurulum
+## Installation
 
 ```sh
-git clone <repo-url> ~/inline-app-volume
+git clone https://github.com/ErcouldnT/inline-app-volume.git ~/inline-app-volume
 ln -s ~/inline-app-volume ~/.local/share/gnome-shell/extensions/inline-app-volume@erkut.local
 ```
 
-Wayland'de oturumu kapatıp açın, ardından:
+On Wayland, log out and back in so GNOME Shell picks up the new extension, then:
 
 ```sh
 gnome-extensions enable inline-app-volume@erkut.local
 ```
+
+On X11 you can instead restart GNOME Shell with <kbd>Alt</kbd>+<kbd>F2</kbd>, `r`.
+
+## Uninstall
+
+```sh
+gnome-extensions disable inline-app-volume@erkut.local
+rm ~/.local/share/gnome-shell/extensions/inline-app-volume@erkut.local
+```
+
+## License
+
+GPL-2.0-or-later
