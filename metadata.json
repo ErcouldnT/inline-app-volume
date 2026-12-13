@@ -1,9 +1,8 @@
 {
-  "uuid": "inline-app-volume@erkut.local",
+  "uuid": "inline-app-volume@ercouldnt.github.io",
   "name": "Inline App Volume",
   "description": "Adds a volume slider for each application right below the volume, microphone and brightness sliders in Quick Settings.",
   "shell-version": [
-    "50",
     "51"
   ],
   "url": "https://github.com/ErcouldnT/inline-app-volume"

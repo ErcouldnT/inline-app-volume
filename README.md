@@ -8,19 +8,19 @@ microphone and brightness sliders. No separate "Mixer" submenu to open.
 - Click the icon to mute / unmute the app
 - Sliders appear when an app starts playing audio and disappear when it stops
 
-Works with GNOME Shell 50–51 on PipeWire (pipewire-pulse) or PulseAudio.
+Works with GNOME Shell 51 on PipeWire (pipewire-pulse) or PulseAudio.
 
 ## Installation
 
 ```sh
 git clone https://github.com/ErcouldnT/inline-app-volume.git ~/inline-app-volume
-ln -s ~/inline-app-volume ~/.local/share/gnome-shell/extensions/inline-app-volume@erkut.local
+ln -s ~/inline-app-volume ~/.local/share/gnome-shell/extensions/inline-app-volume@ercouldnt.github.io
 ```
 
 On Wayland, log out and back in so GNOME Shell picks up the new extension, then:
 
 ```sh
-gnome-extensions enable inline-app-volume@erkut.local
+gnome-extensions enable inline-app-volume@ercouldnt.github.io
 ```
 
 On X11 you can instead restart GNOME Shell with <kbd>Alt</kbd>+<kbd>F2</kbd>, `r`.
@@ -28,8 +28,8 @@ On X11 you can instead restart GNOME Shell with <kbd>Alt</kbd>+<kbd>F2</kbd>, `r
 ## Uninstall
 
 ```sh
-gnome-extensions disable inline-app-volume@erkut.local
-rm ~/.local/share/gnome-shell/extensions/inline-app-volume@erkut.local
+gnome-extensions disable inline-app-volume@ercouldnt.github.io
+rm ~/.local/share/gnome-shell/extensions/inline-app-volume@ercouldnt.github.io
 ```
 
 ## License
