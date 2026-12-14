@@ -3,8 +3,8 @@
 # Inline App Volume
 
 A GNOME Shell extension that adds a volume slider for every application playing
-audio directly into the Quick Settings menu, right below the built-in volume,
-microphone and brightness sliders. No separate "Mixer" submenu to open.
+audio directly into the Quick Settings menu, right below the built-in output
+volume slider. No separate "Mixer" submenu to open.
 
 - The app's icon and name are shown to the left of its slider; for browsers
   and media players the label shows what is playing instead (e.g. the

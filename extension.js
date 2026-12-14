@@ -145,11 +145,20 @@ export default class InlineAppVolume extends Extension {
         this._qs = null;
     }
 
-    // End of the built-in sliders: the first item that is not a QuickSlider
+    // Right below the master volume slider, after app sliders already there
     _sibling() {
-        let child = this._qs.menu.getFirstItem();
-        while (child instanceof QuickSlider)
-            child = child.get_next_sibling();
+        const output = this._qs._volumeOutput?.quickSettingsItems?.[0];
+        let child;
+        if (output?.get_parent()) {
+            child = output.get_next_sibling();
+            while (child instanceof AppSlider)
+                child = child.get_next_sibling();
+        } else {
+            // Fallback: end of the built-in sliders
+            child = this._qs.menu.getFirstItem();
+            while (child instanceof QuickSlider)
+                child = child.get_next_sibling();
+        }
         return child;
     }
 
