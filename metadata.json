@@ -1,7 +1,7 @@
 {
   "uuid": "inline-app-volume@ercouldnt.github.io",
   "name": "Inline App Volume",
-  "description": "Adds a volume slider for every application playing audio directly into Quick Settings, right below the built-in volume, microphone and brightness sliders. No separate mixer menu to open.\n\nFeatures:\n- One slider per app, with the app's icon and name\n- Click the icon to mute / unmute that app\n- Sliders appear when an app starts playing audio and disappear when it stops\n\nWorks with PipeWire (pipewire-pulse) and PulseAudio.",
+  "description": "Adds a volume slider for every application playing audio directly into Quick Settings, right below the built-in volume, microphone and brightness sliders. No separate mixer menu to open.\n\nFeatures:\n- One slider per app, with the app's icon and name\n- Browser tabs and media players show what is playing (e.g. the YouTube video title)\n- Click the icon to mute / unmute that app\n- Sliders appear when an app starts playing audio and disappear when it stops\n- Idle background streams such as speech-dispatcher are hidden\n\nWorks with PipeWire (pipewire-pulse) and PulseAudio.",
   "shell-version": [
     "51"
   ],

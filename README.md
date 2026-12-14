@@ -6,9 +6,13 @@ A GNOME Shell extension that adds a volume slider for every application playing
 audio directly into the Quick Settings menu, right below the built-in volume,
 microphone and brightness sliders. No separate "Mixer" submenu to open.
 
-- The app's icon and name are shown to the left of its slider
+- The app's icon and name are shown to the left of its slider; for browsers
+  and media players the label shows what is playing instead (e.g. the
+  YouTube video's tab title), and it updates when that changes
 - Click the icon to mute / unmute the app
 - Sliders appear when an app starts playing audio and disappear when it stops
+- Background clients that keep an idle stream open (e.g. speech-dispatcher,
+  which browsers start for text-to-speech) are hidden
 
 Works with GNOME Shell 51 on PipeWire (pipewire-pulse) or PulseAudio.
 
